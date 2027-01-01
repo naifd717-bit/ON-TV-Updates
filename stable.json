@@ -3,14 +3,14 @@
     "package_name": "com.ontv.launcher.managed",
     "channel": "stable",
     "enabled": true,
-    "version_code": 179,
+    "version_code": 548,
     "min_supported_code": 0,
     "min_sdk": 19,
     "max_sdk": 1000,
-    "version_name": "1.0.0-M177-ExoPlayer-Only",
-    "notes": "تحديث اختياري لـ ON TV PREMIUM M177\n• إزالة قسم «ألعاب زمان» وملفاته حاليًا.\n• إزالة مشغّل LibVLC واعتماد ExoPlayer للتشغيل.\n• معالجة إعداد المشغّل وترتيب الرئيسية المحفوظين بعد الإزالة.\n• تقليل حجم ملف التثبيت إلى 55.3 ميجابايت.",
-    "apk_url": "https://github.com/naifd717-bit/ON-TV-Updates/releases/download/m42/ON_TV_PREMIUM_M177_EXOPLAYER.apk",
-    "sha256": "d8a1d8f7485f771f5460153809fed9e2bed09c251d713bc8606bcd18e08b6b37",
-    "size_bytes": 55320210
+    "version_name": "1.0.0-M548",
+    "notes": "تحديث اختياري لـ ON TV PREMIUM M548\n• تحسين جودة البث واستقرار القنوات.\n• اختيار المعلّق في قنوات ثمانية عند تعدد المسارات الصوتية.\n• ٢٠ خدمة في إضافات بريميوم، منها ON DRAMA قريبًا.\n• يوتيوب بدون إعلانات للمقاطع المدعومة داخل ON TUBE.\n• فلترة الجودات وقنواتي وتحسين البحث وحماية المكتبة.",
+    "apk_url": "https://github.com/naifd717-bit/ON-TV-Updates/releases/download/m42/ON-TV-M548-Universal.apk",
+    "sha256": "c453d04459951caf9d9b43a97394746acb71de3b0cd76860916694ce92df7dd6",
+    "size_bytes": 129712228
   }
 ]
